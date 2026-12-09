@@ -58,8 +58,8 @@ github.com/palantir/amalgomate v1.63.0 h1:XHnK7ojRXuVj5or4gSYQTekXQrdqNzGJyLQ1Gp
 github.com/palantir/amalgomate v1.63.0/go.mod h1:DnoNqQu3lx5hUMXrH4wB4SYwiAVTXXDzMvEXUtRk9oU=
 github.com/palantir/go-ptimports/v2 v2.58.0 h1:8ZXK5ilFayQy+wiqhgvMe1I7t6wtdMbbkEXsPphRrqM=
 github.com/palantir/go-ptimports/v2 v2.58.0/go.mod h1:oCJmgFsj/a5a1StyoOrgURvTuluCH6d7LkdtIueJfHM=
-github.com/palantir/godel-format-plugin v1.66.0 h1:cDwNE1tAmdvBnz0x+SFVdBU/IOW8GXcYoqBYRwlzRX4=
-github.com/palantir/godel-format-plugin v1.66.0/go.mod h1:l9owkz+ERaRwVyyFFZjP0jdMoir0Fn1BoelD6yEK7gQ=
+github.com/palantir/godel-format-plugin v1.67.0 h1:1C9ynVdPy8/da15YpfEiTV5A/DjYbCXLUCy9BQqkij0=
+github.com/palantir/godel-format-plugin v1.67.0/go.mod h1:cosTBcFkj9GMBCkAWvS1HPxr9pN3haGVTF8Z61F8Gxk=
 github.com/palantir/godel/v2 v2.208.0 h1:WYcyBOa+gXiTzM8b0UvEoE3ojvIWRncrXMzNpbP7b/o=
 github.com/palantir/godel/v2 v2.208.0/go.mod h1:wVuHEzNfraaNqwVZX3CtmJpddYTCHr417sNVtCo0vjo=
 github.com/palantir/pkg v1.4.0 h1:ftQ+tA5IKi6CRTMRDvd22ASJBqTZMgq/inMoUX3sqbI=
