@@ -56,8 +56,8 @@ github.com/nwaples/rardecode v1.1.3 h1:cWCaZwfM5H7nAD6PyEdcVnczzV8i/JtotnyW/dD9l
 github.com/nwaples/rardecode v1.1.3/go.mod h1:5DzqNKiOdpKKBH87u8VlvAnPZMXcGRhxWkRpHbbfGS0=
 github.com/palantir/amalgomate v1.63.0 h1:XHnK7ojRXuVj5or4gSYQTekXQrdqNzGJyLQ1Gp9R11c=
 github.com/palantir/amalgomate v1.63.0/go.mod h1:DnoNqQu3lx5hUMXrH4wB4SYwiAVTXXDzMvEXUtRk9oU=
-github.com/palantir/go-ptimports/v2 v2.58.0 h1:8ZXK5ilFayQy+wiqhgvMe1I7t6wtdMbbkEXsPphRrqM=
-github.com/palantir/go-ptimports/v2 v2.58.0/go.mod h1:oCJmgFsj/a5a1StyoOrgURvTuluCH6d7LkdtIueJfHM=
+github.com/palantir/go-ptimports/v2 v2.59.0 h1:JQNpYymjJOknXN3Ul6FlXk292hZe4MuAFY/D0HSN2H0=
+github.com/palantir/go-ptimports/v2 v2.59.0/go.mod h1:9A4+0L7Yg6e9IU9ENmatv3LZs5eV7Q500+yeyigZ6E8=
 github.com/palantir/godel-format-plugin v1.67.0 h1:1C9ynVdPy8/da15YpfEiTV5A/DjYbCXLUCy9BQqkij0=
 github.com/palantir/godel-format-plugin v1.67.0/go.mod h1:cosTBcFkj9GMBCkAWvS1HPxr9pN3haGVTF8Z61F8Gxk=
 github.com/palantir/godel/v2 v2.208.0 h1:WYcyBOa+gXiTzM8b0UvEoE3ojvIWRncrXMzNpbP7b/o=
