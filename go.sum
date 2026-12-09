@@ -60,8 +60,8 @@ github.com/palantir/go-ptimports/v2 v2.59.0 h1:JQNpYymjJOknXN3Ul6FlXk292hZe4MuAF
 github.com/palantir/go-ptimports/v2 v2.59.0/go.mod h1:9A4+0L7Yg6e9IU9ENmatv3LZs5eV7Q500+yeyigZ6E8=
 github.com/palantir/godel-format-plugin v1.67.0 h1:1C9ynVdPy8/da15YpfEiTV5A/DjYbCXLUCy9BQqkij0=
 github.com/palantir/godel-format-plugin v1.67.0/go.mod h1:cosTBcFkj9GMBCkAWvS1HPxr9pN3haGVTF8Z61F8Gxk=
-github.com/palantir/godel/v2 v2.208.0 h1:WYcyBOa+gXiTzM8b0UvEoE3ojvIWRncrXMzNpbP7b/o=
-github.com/palantir/godel/v2 v2.208.0/go.mod h1:wVuHEzNfraaNqwVZX3CtmJpddYTCHr417sNVtCo0vjo=
+github.com/palantir/godel/v2 v2.209.0 h1:SXxdnjYYoyjqUokRw/QOVT1OvM5FWkz7qEQZkGL2J1U=
+github.com/palantir/godel/v2 v2.209.0/go.mod h1:2NPzUyIbKNttieTivMQsFt6Yw2IVb6amk1dGhsw15VY=
 github.com/palantir/pkg v1.4.0 h1:ftQ+tA5IKi6CRTMRDvd22ASJBqTZMgq/inMoUX3sqbI=
 github.com/palantir/pkg v1.4.0/go.mod h1:Uh49K41jSCVXcWhC/5ccr5PpWgcZXqF9L/aEvGZEKUE=
 github.com/palantir/pkg/cobracli v1.4.0 h1:pMSAaz3rzfkVuaGgOmrgqMkDefizoHdcXtzUroFf5u8=
